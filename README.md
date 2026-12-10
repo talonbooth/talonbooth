@@ -27,11 +27,12 @@
 - 🏛️ I graduated from the [University of Virginia](https://www.virginia.edu/) (2026) - MS in Materials Science and Engineering
 - 🗡️ I'm a huge fan of The Legend of Zelda series!
 
+<!-- Zelda GIF -->
 <div id = "header" align = "center">
   <img
-    src = "https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHU2ZGp1N3AxZWpkejFweGpkbTZ0bWVza3lldm4zYXF4ZzIyMzBnZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/5UteRPYSpbT6tmHRgT/giphy.gif"
-    width = "200"
-    alt = "hammering_gif"
+      src = "assets/zelda_cycle_gif.gif"
+      width = "400"
+      alt = "zelda_cycle_gif"
   />
 </div>
 
