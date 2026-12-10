@@ -30,7 +30,7 @@
 <!-- Zelda GIF -->
 <div id = "header" align = "center">
   <img
-      src = "assets/zelda_cycle_gif.gif"
+      src = "assets/zelda_cycle.gif"
       width = "400"
       alt = "zelda_cycle_gif"
   />
