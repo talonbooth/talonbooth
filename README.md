@@ -73,7 +73,7 @@
 
 ***
 
-<!-- GitHub Stats -->
+<!-- GitHub stats -->
 <p align = "center">
   <img src = "https://github-readme-stats.vercel.app/api?username=talonbooth&show_icons=true&theme=tokyonight" height = "200"/>
   <img src = "https://github-readme-stats.vercel.app/api/top-langs/?username=talonbooth&layout=compact&theme=tokyonight" height = "200"/>
