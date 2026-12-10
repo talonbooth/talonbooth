@@ -31,7 +31,7 @@
 <div id = "header" align = "center">
   <img
       src = "assets/zelda_cycle.gif"
-      width = "400"
+      width = "300"
       alt = "zelda_cycle_gif"
   />
 </div>
